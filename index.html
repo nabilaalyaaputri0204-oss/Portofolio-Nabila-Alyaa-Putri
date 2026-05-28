@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Nabila Alyaa Putri | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+:root{
+  --navy:#1B2A3B;
+  --navy2:#24384D;
+  --gold:#B8965A;
+  --gold-light:#D4B483;
+  --cream:#F8F5F0;
+  --white:#FFFFFF;
+  --text:#1B2A3B;
+  --muted:#6E7B87;
+  --border:#E5E0D9;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Source Sans 3', sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  overflow-x:hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  height:70px;
+  background:rgba(27,42,59,0.96);
+  backdrop-filter:blur(8px);
+  z-index:1000;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:0 60px;
+}
+
+.nav-logo{
+  font-family:'Playfair Display', serif;
+  color:var(--gold);
+  font-size:1.2rem;
+  font-weight:700;
+}
+
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:40px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:rgba(255,255,255,0.7);
+  font-size:0.82rem;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:var(--gold-light);
+}
+
+/* ================= HERO ================= */
+
+#hero{
+  min-height:100vh;
+
+  display:flex;
+  align-items:center;
+
+  padding:120px 60px 80px;
+
+  background:linear-gradient(
+    135deg,
+    #1B2A3B,
+    #24384D
+  );
+
+  position:relative;
+  overflow:hidden;
+}
+
+.hero-container{
+  max-width:1200px;
+  width:100%;
+  margin:auto;
+
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
+}
+
+.hero-left{
+  animation:fadeUp 1s ease;
+}
+
+.hero-tag{
+  color:var(--gold);
+  letter-spacing:4px;
+  text-transform:uppercase;
+  font-size:0.8rem;
+  margin-bottom:20px;
+}
+
+.hero-name{
+  font-family:'Playfair Display', serif;
+  font-size:4rem;
+  line-height:1.1;
+  color:white;
+}
+
+.hero-name span{
+  color:var(--gold-light);
+  font-style:italic;
+  font-weight:400;
+}
+
+.hero-line{
+  width:70px;
+  height:3px;
+  background:var(--gold);
+  margin:30px 0;
+}
+
+.hero-role{
+  color:rgba(255,255,255,0.6);
+  text-transform:uppercase;
+  letter-spacing:4px;
+  font-size:0.9rem;
+}
+
+.hero-right{
+  animation:fadeUp 1s ease;
+}
+
+.hero-desc{
+  color:rgba(255,255,255,0.72);
+  line-height:2;
+  font-size:1rem;
+  margin-bottom:35px;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.btn-primary{
+  padding:14px 30px;
+  background:var(--gold);
+  color:var(--navy);
+  text-decoration:none;
+  font-size:0.82rem;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn-primary:hover{
+  background:var(--gold-light);
+}
+
+.btn-outline{
+  padding:14px 30px;
+  border:1px solid rgba(255,255,255,0.3);
+  color:white;
+  text-decoration:none;
+  font-size:0.82rem;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  transition:0.3s;
+}
+
+.btn-outline:hover{
+  border-color:var(--gold);
+  color:var(--gold-light);
+}
+
+.hero-stats{
+  display:flex;
+  gap:40px;
+  margin-top:50px;
+  flex-wrap:wrap;
+}
+
+.stat-number{
+  font-family:'Playfair Display', serif;
+  color:var(--gold);
+  font-size:2rem;
+}
+
+.stat-label{
+  color:rgba(255,255,255,0.5);
+  font-size:0.75rem;
+  letter-spacing:2px;
+  margin-top:5px;
+}
+
+/* ================= SECTION ================= */
+
+.section{
+  padding:100px 60px;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+}
+
+.section-header{
+  margin-bottom:60px;
+}
+
+.section-tag{
+  color:var(--gold);
+  text-transform:uppercase;
+  letter-spacing:4px;
+  font-size:0.75rem;
+  margin-bottom:15px;
+}
+
+.section-title{
+  font-family:'Playfair Display', serif;
+  font-size:2.5rem;
+}
+
+.section-line{
+  width:60px;
+  height:3px;
+  background:var(--gold);
+  margin-top:20px;
+}
+
+/* ================= ABOUT ================= */
+
+.about-grid{
+  display:grid;
+  grid-template-columns:320px 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+.about-photo{
+  width:100%;
+  aspect-ratio:3/4;
+  overflow:hidden;
+  position:relative;
+}
+
+.about-photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.about-photo::after{
+  content:'';
+  position:absolute;
+  top:15px;
+  left:15px;
+  right:-15px;
+  bottom:-15px;
+  border:2px solid var(--gold);
+  z-index:-1;
+}
+
+.about-text p{
+  line-height:2;
+  margin-bottom:20px;
+  color:#4A5662;
+}
+
+.qualities{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:30px;
+}
+
+.quality{
+  border:1px solid var(--border);
+  padding:10px 18px;
+  font-size:0.8rem;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+/* ================= SKILLS ================= */
+
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.skill-card{
+  background:white;
+  padding:35px;
+  border:1px solid var(--border);
+  transition:0.3s;
+}
+
+.skill-card:hover{
+  transform:translateY(-5px);
+}
+
+.skill-number{
+  color:var(--gold);
+  margin-bottom:15px;
+}
+
+.skill-title{
+  font-family:'Playfair Display', serif;
+  font-size:1.2rem;
+  margin-bottom:20px;
+}
+
+.skill-list{
+  list-style:none;
+}
+
+.skill-list li{
+  margin-bottom:12px;
+  color:var(--muted);
+}
+
+/* ================= PROJECTS ================= */
+
+.projects{
+  background:white;
+}
+
+.projects-list{
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+.project-card{
+  border:1px solid var(--border);
+  display:grid;
+  grid-template-columns:80px 1fr;
+  transition:0.3s;
+}
+
+.project-card:hover{
+  transform:translateY(-3px);
+}
+
+.project-number{
+  background:var(--navy);
+  color:var(--gold);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:'Playfair Display', serif;
+  font-size:1.2rem;
+}
+
+.project-content{
+  padding:35px;
+}
+
+.project-type{
+  color:var(--gold);
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font-size:0.7rem;
+  margin-bottom:10px;
+}
+
+.project-name{
+  font-family:'Playfair Display', serif;
+  font-size:1.5rem;
+  margin-bottom:15px;
+}
+
+.project-desc{
+  line-height:1.9;
+  color:var(--muted);
+  margin-bottom:25px;
+}
+
+.tech-stack{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:25px;
+}
+
+.tech-stack span{
+  border:1px solid var(--border);
+  padding:6px 12px;
+  font-size:0.72rem;
+  text-transform:uppercase;
+}
+
+.project-link{
+  text-decoration:none;
+  color:var(--navy);
+  font-weight:600;
+}
+
+/* ================= EXPERIENCE ================= */
+
+.timeline{
+  border-left:2px solid var(--gold);
+  padding-left:40px;
+}
+
+.timeline-item{
+  margin-bottom:50px;
+  position:relative;
+}
+
+.timeline-item::before{
+  content:'';
+  width:16px;
+  height:16px;
+  background:var(--gold);
+  border-radius:50%;
+  position:absolute;
+  left:-49px;
+  top:5px;
+}
+
+.timeline-title{
+  font-family:'Playfair Display', serif;
+  font-size:1.3rem;
+  margin-bottom:5px;
+}
+
+.timeline-sub{
+  color:var(--gold);
+  margin-bottom:15px;
+}
+
+.timeline-desc{
+  line-height:1.9;
+  color:var(--muted);
+}
+
+/* ================= EDUCATION ================= */
+
+.education-card{
+  background:white;
+  border:1px solid var(--border);
+  padding:40px;
+}
+
+.edu-year{
+  color:var(--gold);
+  margin-bottom:10px;
+}
+
+.edu-title{
+  font-family:'Playfair Display', serif;
+  font-size:1.5rem;
+  margin-bottom:10px;
+}
+
+.edu-campus{
+  color:var(--muted);
+  margin-bottom:20px;
+}
+
+.edu-desc{
+  line-height:1.9;
+  color:var(--muted);
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+  background:var(--navy);
+  color:white;
+}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+}
+
+.contact-title{
+  font-family:'Playfair Display', serif;
+  font-size:2.5rem;
+  margin-bottom:20px;
+}
+
+.contact-title span{
+  color:var(--gold-light);
+  font-style:italic;
+  font-weight:400;
+}
+
+.contact-desc{
+  color:rgba(255,255,255,0.7);
+  line-height:2;
+}
+
+.contact-info{
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+.contact-item{
+  border:1px solid rgba(255,255,255,0.1);
+  padding:20px;
+}
+
+.contact-label{
+  color:var(--gold);
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font-size:0.7rem;
+  margin-bottom:10px;
+}
+
+.contact-value{
+  color:white;
+  text-decoration:none;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+  background:#111820;
+  color:rgba(255,255,255,0.4);
+  text-align:center;
+  padding:30px;
+  font-size:0.9rem;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+  nav{
+    padding:0 25px;
+  }
+
+  .nav-links{
+    gap:20px;
+  }
+
+  .hero-container,
+  .about-grid,
+  .contact-grid{
+    grid-template-columns:1fr;
+  }
+
+  .hero-name{
+    font-size:3rem;
+  }
+
+  .section{
+    padding:80px 25px;
+  }
+
+  #hero{
+    padding:120px 25px 80px;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .nav-links{
+    display:none;
+  }
+
+  .hero-name{
+    font-size:2.5rem;
+  }
+
+  .section-title{
+    font-size:2rem;
+  }
+
+  .project-card{
+    grid-template-columns:1fr;
+  }
+
+  .project-number{
+    padding:20px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+  <div class="nav-logo">
+    Nabila Alyaa Putri
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#about">Tentang</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Pengalaman</a></li>
+    <li><a href="#education">Pendidikan</a></li>
+    <li><a href="#contact">Kontak</a></li>
+  </ul>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section id="hero">
+
+  <div class="hero-container">
+
+    <div class="hero-left">
+
+      <div class="hero-tag">
+        Portfolio
+      </div>
+
+      <h1 class="hero-name">
+        Nabila Alyaa
+        <span>Putri</span>
+      </h1>
+
+      <div class="hero-line"></div>
+
+      <div class="hero-role">
+        Mahasiswi Teknik Informatika
+      </div>
+
+      <div class="hero-stats">
+
+        <div>
+          <div class="stat-number">2</div>
+          <div class="stat-label">PROJECT WEBSITE</div>
+        </div>
+
+        <div>
+          <div class="stat-number">3.73</div>
+          <div class="stat-label">IPK</div>
+        </div>
+
+        <div>
+          <div class="stat-number">TOP 10</div>
+          <div class="stat-label">UNESCO ASEAN</div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="hero-right">
+
+      <p class="hero-desc">
+        Mahasiswi Teknik Informatika Universitas Lampung
+        yang memiliki minat pada pengembangan website,
+        sistem informasi, dan analisis data.
+        Saya telah mengembangkan beberapa proyek website
+        seperti platform diskusi belajar dan aplikasi
+        pencatatan keuangan.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="#projects" class="btn-primary">
+          Lihat Project
+        </a>
+
+        <a href="#contact" class="btn-outline">
+          Hubungi Saya
+        </a>
+
+        <a href="CV NABILA ALYAA PUTRI NEW.pdf"
+           download
+           class="btn-outline">
+           Download CV
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section class="section" id="about">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-tag">
+        Tentang Saya
+      </div>
+
+      <h2 class="section-title">
+        Profil Singkat
+      </h2>
+
+      <div class="section-line"></div>
+
+    </div>
+
+    <div class="about-grid">
+
+      <div class="about-photo">
+        <img src="fotoaya.jpg" alt="Nabila">
+      </div>
+
+      <div class="about-text">
+
+        <p>
+          Saya adalah mahasiswi Teknik Informatika
+          Universitas Lampung dengan IPK 3.73
+          yang memiliki minat dalam pengembangan
+          perangkat lunak, analisis data,
+          dan teknologi berbasis sistem informasi.
+        </p>
+
+        <p>
+          Saya memiliki pengalaman dalam organisasi
+          dan administrasi melalui berbagai kegiatan
+          sekolah maupun kampus, serta aktif dalam
+          kegiatan edukasi dan pengembangan mahasiswa.
+        </p>
+
+        <p>
+          Selain kemampuan teknis, saya juga memiliki
+          kemampuan komunikasi, manajemen waktu,
+          dan problem solving yang baik untuk bekerja
+          secara individu maupun tim.
+        </p>
+
+        <div class="qualities">
+
+          <div class="quality">Komunikatif</div>
+
+          <div class="quality">Problem Solving</div>
+
+          <div class="quality">Team Work</div>
+
+          <div class="quality">Leadership</div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= SKILLS ================= -->
+
+<section class="section" id="skills">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-tag">
+        Kompetensi
+      </div>
+
+      <h2 class="section-title">
+        Skills
+      </h2>
+
+      <div class="section-line"></div>
+
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card">
+
+        <div class="skill-number">
+          01
+        </div>
+
+        <div class="skill-title">
+          Technical Skills
+        </div>
+
+        <ul class="skill-list">
+
+          <li>HTML & CSS</li>
+
+          <li>JavaScript</li>
+
+          <li>PHP</li>
+
+          <li>MySQL</li>
+
+          <li>Microsoft Office</li>
+
+          <li>FPGA / VHDL</li>
+
+        </ul>
+
+      </div>
+
+      <div class="skill-card">
+
+        <div class="skill-number">
+          02
+        </div>
+
+        <div class="skill-title">
+          Soft Skills
+        </div>
+
+        <ul class="skill-list">
+
+          <li>Komunikasi</li>
+
+          <li>Problem Solving</li>
+
+          <li>Time Management</li>
+
+          <li>Leadership</li>
+
+          <li>Public Speaking</li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= PROJECTS ================= -->
+
+<section class="section projects" id="projects">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-tag">
+        Projects
+      </div>
+
+      <h2 class="section-title">
+        Proyek Unggulan
+      </h2>
+
+      <div class="section-line"></div>
+
+    </div>
+
+    <div class="projects-list">
+
+      <!-- LEARNLOOP -->
+
+      <div class="project-card">
+
+        <div class="project-number">
+          01
+        </div>
+
+        <div class="project-content">
+
+          <div class="project-type">
+            Web Application
+          </div>
+
+          <div class="project-name">
+            LearnLoop
+          </div>
+
+          <div class="project-desc">
+            Platform diskusi belajar berbasis website
+            yang memungkinkan pengguna untuk berbagi
+            materi pembelajaran, berdiskusi, dan
+            mengunggah konten edukatif.
+            Konsep aplikasi dibuat menyerupai social media
+            agar interaksi belajar menjadi lebih menarik
+            dan interaktif.
+          </div>
+
+          <div class="tech-stack">
+
+            <span>HTML</span>
+
+            <span>CSS</span>
+
+            <span>JavaScript</span>
+
+            <span>MySQL</span>
+
+          </div>
+
+          <a href="https://github.com/farhanna26/learnloop"
+             target="_blank"
+             class="project-link">
+
+             Lihat GitHub →
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- FINTRACE -->
+
+      <div class="project-card">
+
+        <div class="project-number">
+          02
+        </div>
+
+        <div class="project-content">
+
+          <div class="project-type">
+            Finance Website
+          </div>
+
+          <div class="project-name">
+            FinTrace
+          </div>
+
+          <div class="project-desc">
+            Website pencatatan keuangan yang digunakan
+            untuk memantau pemasukan dan pengeluaran
+            secara terstruktur.
+            Memudahkan pengguna dalam mengelola transaksi
+            keuangan harian dengan tampilan sederhana
+            dan mudah digunakan.
+          </div>
+
+          <div class="tech-stack">
+
+            <span>HTML</span>
+
+            <span>CSS</span>
+
+            <span>JavaScript</span>
+
+            <span>PHP</span>
+
+            <span>MySQL</span>
+
+          </div>
+
+          <a href="https://github.com/nabilaalyaaputri0204-oss/Projek-Keuangan"
+             target="_blank"
+             class="project-link">
+
+             Lihat GitHub →
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+
+<section class="section" id="experience">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-tag">
+        Experience
+      </div>
+
+      <h2 class="section-title">
+        Pengalaman Organisasi
+      </h2>
+
+      <div class="section-line"></div>
+
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+
+        <div class="timeline-title">
+          Sekretaris Menteri Kementerian Kreatif
+        </div>
+
+        <div class="timeline-sub">
+          OSIS SMAIT Ar-Raihan | 2022 - 2023
+        </div>
+
+        <div class="timeline-desc">
+          Mengelola administrasi dan dokumentasi
+          kegiatan kementerian kreatif serta membantu
+          perencanaan program kerja dan kegiatan sekolah.
+        </div>
+
+      </div>
+
+      <div class="timeline-item">
+
+        <div class="timeline-title">
+          Kerani Dewan Ambalan
+        </div>
+
+        <div class="timeline-sub">
+          SMAIT Ar-Raihan | 2021 - 2022
+        </div>
+
+        <div class="timeline-desc">
+          Bertanggung jawab dalam pencatatan administrasi,
+          surat menyurat organisasi,
+          dan pengelolaan data anggota kepramukaan.
+        </div>
+
+      </div>
+
+      <div class="timeline-item">
+
+        <div class="timeline-title">
+          Pemateri HOME HIMATRO
+        </div>
+
+        <div class="timeline-sub">
+          HIMATRO | 2026
+        </div>
+
+        <div class="timeline-desc">
+          Menjadi pemateri dalam kegiatan edukasi
+          dan pengembangan mahasiswa dengan penyampaian
+          materi yang komunikatif dan interaktif.
+        </div>
+
+      </div>
+
+      <div class="timeline-item">
+
+        <div class="timeline-title">
+          TOP 10 Best Application ASEAN
+        </div>
+
+        <div class="timeline-sub">
+          UNESCO
+        </div>
+
+        <div class="timeline-desc">
+          Berhasil masuk 10 besar kompetisi aplikasi
+          tingkat ASEAN dengan pengembangan ide kreatif
+          dan inovatif.
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= EDUCATION ================= -->
+
+<section class="section" id="education">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-tag">
+        Education
+      </div>
+
+      <h2 class="section-title">
+        Pendidikan
+      </h2>
+
+      <div class="section-line"></div>
+
+    </div>
+
+    <div class="education-card">
+
+      <div class="edu-year">
+        2024 - Sekarang
+      </div>
+
+      <div class="edu-title">
+        Teknik Informatika
+      </div>
+
+      <div class="edu-campus">
+        Universitas Lampung
+      </div>
+
+      <div class="edu-desc">
+        Menempuh pendidikan di bidang Teknik Informatika
+        dengan fokus pada pengembangan perangkat lunak,
+        sistem informasi, basis data,
+        dan teknologi web.
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section class="section contact" id="contact">
+
+  <div class="container">
+
+    <div class="contact-grid">
+
+      <div>
+
+        <h2 class="contact-title">
+          Terbuka untuk
+          <span>Kolaborasi</span>
+        </h2>
+
+        <p class="contact-desc">
+          Saya terbuka untuk peluang magang,
+          kerja sama proyek,
+          pengembangan website,
+          maupun kolaborasi akademik lainnya.
+        </p>
+
+      </div>
+
+      <div class="contact-info">
+
+        <div class="contact-item">
+
+          <div class="contact-label">
+            Email
+          </div>
+
+          <a href="mailto:nabilaalyaaputri00@gmail.com"
+             class="contact-value">
+
+             nabilaalyaaputri0204@gmail.com
+
+          </a>
+
+        </div>
+
+        <div class="contact-item">
+
+          <div class="contact-label">
+            GitHub
+          </div>
+
+          <a href="https://github.com/nabilaalyaaputri0204-oss"
+             target="_blank"
+             class="contact-value">
+
+             github.com/nabilaalyaaputri0204-oss
+
+          </a>
+
+        </div>
+
+        <div class="contact-item">
+
+          <div class="contact-label">
+            Lokasi
+          </div>
+
+          <div class="contact-value">
+            Bandar Lampung, Indonesia
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+  © 2025 Nabila Alyaa Putri — Portfolio Website
+
+</footer>
+
+</body>
+</html>
